@@ -1,0 +1,21 @@
+match_id,inning,over,ball,batter,bowler,batsman_runs,total_runs
+1,1,1,1,Player A,Bowler X,0,0
+1,1,1,2,Player A,Bowler X,4,4
+1,1,1,3,Player A,Bowler X,1,1
+1,1,1,4,Player B,Bowler X,2,2
+1,1,1,5,Player B,Bowler X,6,6
+1,1,2,1,Player C,Bowler Y,3,3
+1,1,2,2,Player C,Bowler Y,0,0
+1,1,2,3,Player C,Bowler Y,1,1
+1,1,2,4,Player D,Bowler Y,4,4
+1,1,2,5,Player D,Bowler Y,2,2
+2,1,1,1,Player E,Bowler Z,6,6
+2,1,1,2,Player E,Bowler Z,1,1
+2,1,1,3,Player F,Bowler Z,0,0
+2,1,1,4,Player F,Bowler Z,2,2
+2,1,1,5,Player F,Bowler Z,4,4
+2,1,2,1,Player G,Bowler W,1,1
+2,1,2,2,Player G,Bowler W,3,3
+2,1,2,3,Player H,Bowler W,2,2
+2,1,2,4,Player H,Bowler W,0,0
+2,1,2,5,Player H,Bowler W,6,6
